@@ -1,0 +1,433 @@
+[
+  {
+    "question": "¿Cuál es la aplicación recomendada para configurar el correo de Innovatech en Android?",
+    "contexts": [
+      "Se recomienda usar la aplicación oficial de Gmail o Microsoft Outlook.",
+      "Usando la app de Microsoft Outlook (Recomendado):"
+    ],
+    "ground_truth": "Se recomienda usar la aplicación oficial de Gmail o Microsoft Outlook, siendo Microsoft Outlook la opción preferida."
+  },
+  {
+    "question": "¿Qué debo hacer si tengo problemas para configurar mi correo en el móvil?",
+    "contexts": [
+      "Si encuentra problemas durante la configuración, como errores de autenticación o políticas de seguridad, por favor, cree un ticket en http://support.innovatech.com en la categoría \"Dispositivos Móviles\"."
+    ],
+    "ground_truth": "Si encuentra problemas durante la configuración, como errores de autenticación o políticas de seguridad, debe crear un ticket en http://support.innovatech.com en la categoría \"Dispositivos Móviles\"."
+  },
+  {
+    "question": "Al configurar mi correo de Innovatech en el móvil, ¿qué políticas de seguridad estoy aceptando?",
+    "contexts": [
+      "El dispositivo debe tener configurado un código de acceso, PIN, patrón o biometría (huella dactilar, reconocimiento facial).",
+      "El departamento de TI tendrá la capacidad de borrar remotamente los datos corporativos del dispositivo en caso de pérdida o robo, sin afectar sus datos personales."
+    ],
+    "ground_truth": "Usted acepta dos políticas de seguridad principales: 1) El dispositivo debe tener configurado un código de acceso, PIN, patrón o biometría. 2) El departamento de TI tendrá la capacidad de borrar remotamente los datos corporativos del dispositivo en caso de pérdida o robo."
+  },
+  {
+    "question": "¿Cómo configuro mi correo Innovatech en un iPhone?",
+    "contexts": [
+      "Vaya a \"Ajustes\" > \"Mail\" > \"Cuentas\".",
+      "Seleccione \"Añadir cuenta\".",
+      "En la lista de proveedores, elija \"Microsoft Exchange\".",
+      "En el campo \"Email\", ingrese su dirección de correo completa (ej: nombre.apellido@innovatech.com).",
+      "Toque \"Siguiente\". Aparecerá una ventana emergente. Seleccione \"Iniciar sesión\".",
+      "Ingrese su contraseña y toque \"Iniciar sesión\".",
+      "Apruebe el inicio de sesión a través de su método de autenticación multifactor (MFA).",
+      "Toque \"Guardar\". Su cuenta ya está configurada."
+    ],
+    "ground_truth": "Debe ir a \"Ajustes\" > \"Mail\" > \"Cuentas\", seleccionar \"Añadir cuenta\" y elegir \"Microsoft Exchange\". Ingrese su dirección de correo completa, toque \"Siguiente\" y seleccione \"Iniciar sesión\". Finalmente, ingrese su contraseña, apruebe la autenticación multifactor (MFA) y toque \"Guardar\"."
+  },
+  {
+    "question": "¿Qué tipo de cuenta debo seleccionar en la app de Gmail para añadir mi correo de Innovatech?",
+    "contexts": [
+      "Elija el tipo de cuenta: \"Exchange y Office 365\"."
+    ],
+    "ground_truth": "Debe elegir el tipo de cuenta \"Exchange y Office 365\"."
+  },
+  {
+    "question": "¿Cuál es el primer paso recomendado si no me puedo conectar a la VPN?",
+    "contexts": [
+      "Paso 1: Verificar la Conexión a Internet Básica El 90% de los problemas de VPN se deben a una mala conexión a internet local.",
+      "Abra un navegador web e intente acceder a un sitio público como google.com o bbc.com."
+    ],
+    "ground_truth": "El primer paso es verificar su conexión a internet básica, ya que el 90% de los problemas de VPN se deben a una mala conexión local. Debe intentar acceder a un sitio web público como google.com para confirmarlo."
+  },
+  {
+    "question": "¿Cuál es la dirección correcta del portal de GlobalProtect VPN?",
+    "contexts": [
+      "En la pestaña \"General\", asegúrese de que la dirección del portal sea exactamente: vpn.innovatech.com"
+    ],
+    "ground_truth": "La dirección exacta del portal es: vpn.innovatech.com"
+  },
+  {
+    "question": "¿Qué información debo incluir en un ticket de soporte si mi VPN sigue fallando después de seguir la guía?",
+    "contexts": [
+      "Título del Ticket: \"Problema de Conexión VPN\"",
+      "Una captura de pantalla del mensaje de error exacto que muestra el cliente GlobalProtect.",
+      "Una breve descripción de los pasos de esta guía que ya ha intentado.",
+      "Su ubicación física (ej: \"Trabajando desde casa en Madrid\", \"En la oficina de Londres\").",
+      "¿El problema es constante o intermitente?"
+    ],
+    "ground_truth": "Debe crear un ticket con el título \"Problema de Conexión VPN\" e incluir: una captura de pantalla del mensaje de error exacto, una descripción de los pasos de la guía que ya intentó, su ubicación física y si el problema es constante o intermitente."
+  },
+  {
+    "question": "¿Para qué sistemas operativos es la guía de solución de problemas de la VPN?",
+    "contexts": [
+      "Este documento es aplicable a todos los empleados que utilizan el cliente GlobalProtect VPN en dispositivos corporativos con Windows o macOS para acceder a los recursos de la red interna."
+    ],
+    "ground_truth": "La guía es aplicable para el cliente GlobalProtect VPN en dispositivos corporativos con Windows o macOS."
+  },
+  {
+    "question": "¿Cómo reinicio el cliente GlobalProtect VPN?",
+    "contexts": [
+      "Busque el icono de GlobalProtect (un globo terráqueo) en su barra de tareas (Windows) o barra de menú (macOS).",
+      "Haga clic en el icono y luego en el menú de \"hamburguesa\" (tres líneas horizontales).",
+      "Seleccione \"Desconectar\".",
+      "Espere 10 segundos.",
+      "Vuelva a hacer clic en el icono y seleccione \"Conectar\"."
+    ],
+    "ground_truth": "Busque el icono de GlobalProtect (un globo terráqueo), haga clic en él y luego en el menú de \"hamburguesa\". Seleccione \"Desconectar\", espere 10 segundos y vuelva a hacer clic en el icono para seleccionar \"Conectar\"."
+  },
+  {
+    "question": "Mi micrófono no funciona en Teams, ¿qué es lo primero que debo revisar?",
+    "contexts": [
+      "¿Está el micrófono en silencio (mute)? Verifique el botón de silencio físico en sus auriculares o micrófono.",
+      "Reinicie la aplicación Teams: Cierre completamente Microsoft Teams (haga clic derecho en el icono de la barra de tareas y seleccione \"Salir\") y vuelva a abrirlo."
+    ],
+    "ground_truth": "Primero, verifique si su micrófono o auriculares tienen un botón de silencio físico activado. Si eso no funciona, reinicie la aplicación Teams cerrándola completamente y volviéndola a abrir."
+  },
+  {
+    "question": "¿Cómo puedo hacer una llamada de prueba en Teams para verificar mi audio?",
+    "contexts": [
+      "O, si ya está en una reunión: Haga clic en los tres puntos (...) en la parte superior y seleccione \"Configuración\" -> \"Configuración de dispositivos\".",
+      "En este mismo panel de configuración, haga clic en \"Hacer una llamada de prueba\"."
+    ],
+    "ground_truth": "En la configuración de dispositivos de Teams (accesible a través de los tres puntos (...) > \"Configuración\" > \"Configuración de dispositivos\"), haga clic en el botón \"Hacer una llamada de prueba\"."
+  },
+  {
+    "question": "Teams no detecta mi cámara. ¿Qué configuración del sistema operativo debo revisar en macOS?",
+    "contexts": [
+      "En macOS:",
+      "Vaya a Menú Apple > Ajustes del Sistema > Privacidad y seguridad.",
+      "Seleccione \"Cámara\".",
+      "Asegúrese de que la casilla junto a Microsoft Teams esté marcada."
+    ],
+    "ground_truth": "En macOS, debe ir a Menú Apple > Ajustes del Sistema > Privacidad y seguridad. Allí, seleccione \"Cámara\" y asegúrese de que la casilla junto a Microsoft Teams esté marcada."
+  },
+  {
+    "question": "¿Cómo reviso qué micrófono está usando Teams durante una reunión?",
+    "contexts": [
+      "O, si ya está en una reunión: Haga clic en los tres puntos (...) en la parte superior y seleccione \"Configuración\" -> \"Configuración de dispositivos\".",
+      "En el menú desplegable \"Dispositivos de audio\", asegúrese de que esté seleccionado su dispositivo principal (ej: \"Logitech USB Headset\", \"Jabra Evolve 75\")."
+    ],
+    "ground_truth": "Durante la reunión, haga clic en los tres puntos (...) en la parte superior y seleccione \"Configuración\" -> \"Configuración de dispositivos\". En el menú desplegable \"Dispositivos de audio\" o \"Micrófono\", puede verificar qué dispositivo está seleccionado."
+  },
+  {
+    "question": "¿Cómo actualizo los controladores (drivers) de mi cámara web en Windows?",
+    "contexts": [
+      "Vaya a Inicio (en Windows) y escriba \"Administrador de dispositivos\".",
+      "Expanda las secciones \"Controladoras de sonido y video y dispositivos de juego\" y \"Cámaras\".",
+      "Haga clic derecho en su dispositivo (ej: su cámara web) y seleccione \"Actualizar controlador\"."
+    ],
+    "ground_truth": "Vaya a Inicio y escriba \"Administrador de dispositivos\". Expanda la sección \"Cámaras\", haga clic derecho en su cámara web y seleccione \"Actualizar controlador\"."
+  },
+  {
+    "question": "¿Cuál es el código de vestimenta en Innovatech Solutions?",
+    "contexts": [
+      "Código de Vestimenta: Nuestro código de vestimenta es \"Business Casual\".",
+      "Se espera que los empleados vistan de manera profesional y apropiada para un entorno de oficina."
+    ],
+    "ground_truth": "El código de vestimenta es \"Business Casual\". Se espera que los empleados vistan de manera profesional y apropiada para un entorno de oficina."
+  },
+  {
+    "question": "¿Cuál es la misión de Innovatech Solutions?",
+    "contexts": [
+      "Misión: Desarrollar soluciones tecnológicas innovadoras que empoderen a nuestros clientes y simplifiquen la complejidad del mundo digital."
+    ],
+    "ground_truth": "La misión de Innovatech Solutions es desarrollar soluciones tecnológicas innovadoras que empoderen a sus clientes y simplifiquen la complejidad del mundo digital."
+  },
+  {
+    "question": "¿Cuál es el horario laboral estándar?",
+    "contexts": [
+      "Horario Laboral: Nuestro horario estándar es de lunes a viernes, de 9:00 a.m. a 6:00 p.m., con una hora para el almuerzo."
+    ],
+    "ground_truth": "El horario laboral estándar es de lunes a viernes, de 9:00 a.m. a 6:00 p.m., con una hora para el almuerzo."
+  },
+  {
+    "question": "¿Innovatech permite el trabajo remoto?",
+    "contexts": [
+      "Política de Trabajo Remoto: Innovatech ofrece un modelo de trabajo híbrido.",
+      "Los detalles y la elegibilidad se definen a nivel de equipo y deben ser aprobados por el gerente directo."
+    ],
+    "ground_truth": "Sí, Innovatech ofrece un modelo de trabajo híbrido. Sin embargo, los detalles y la elegibilidad se definen a nivel de equipo y requieren la aprobación del gerente directo."
+  },
+  {
+    "question": "¿Cuáles son los valores fundamentales de Innovatech?",
+    "contexts": [
+      "Innovación Constante: Abrazamos el cambio y buscamos incansablemente nuevas y mejores formas de hacer las cosas.",
+      "Integridad Absoluta: Actuamos con honestidad y transparencia en todas nuestras interacciones.",
+      "Colaboración Radical: Creemos que los mejores resultados surgen del trabajo en equipo y la diversidad de pensamiento.",
+      "Enfoque en el Cliente: El éxito de nuestros clientes es nuestro éxito.",
+      "Pasión por la Excelencia: Nos esforzamos por la más alta calidad en todo lo que hacemos."
+    ],
+    "ground_truth": "Los valores de Innovatech son: Innovación Constante, Integridad Absoluta, Colaboración Radical, Enfoque en el Cliente y Pasión por la Excelencia."
+  },
+  {
+    "question": "¿Cómo agrego una impresora de red en Windows 10 u 11?",
+    "contexts": [
+      "Asegúrese de estar conectado a la red de la oficina (ya sea por cable Ethernet o por la red Wi-Fi \"Innovatech_Corp\").",
+      "Abra el Explorador de Archivos (la carpeta amarilla en la barra de tareas o presione Tecla de Windows + E).",
+      "En la barra de direcciones en la parte superior, escriba la siguiente ruta y presione Enter: \\\\printserv01",
+      "Aparecerá una ventana con la lista de todas las impresoras de red disponibles.",
+      "Haga doble clic sobre el nombre de la impresora.",
+      "Windows comenzará a instalar los controladores automáticamente."
+    ],
+    "ground_truth": "Primero, asegúrese de estar conectado a la red \"Innovatech_Corp\". Luego, abra el Explorador de Archivos, escriba \\\\printserv01 en la barra de direcciones y presione Enter. Cuando aparezca la lista de impresoras, haga doble clic en la que desea agregar y Windows la instalará automáticamente."
+  },
+  {
+    "question": "¿Cómo agrego una impresora de red en una Mac (macOS)?",
+    "contexts": [
+      "Abra \"Ajustes del Sistema\" (desde el menú Apple o el Dock).",
+      "En la barra lateral, seleccione \"Impresoras y escáneres\".",
+      "Haga clic en el botón \"Añadir impresora, escáner o fax...\".",
+      "Aparecerá una ventana. Las impresoras de red de Innovatech deberían aparecer automáticamente en la pestaña \"Por omisión\".",
+      "Seleccione la impresora que desea agregar de la lista.",
+      "Haga clic en el botón \"Añadir\"."
+    ],
+    "ground_truth": "Abra \"Ajustes del Sistema\" y seleccione \"Impresoras y escáneres\". Haga clic en \"Añadir impresora, escáner o fax...\". Las impresoras de Innovatech deberían aparecer en la pestaña \"Por omisión\"; seleccione la que desea y haga clic en \"Añadir\"."
+  },
+  {
+    "question": "Escribí \\\\printserv01 en Windows pero no veo ninguna impresora. ¿Cuál puede ser el problema?",
+    "contexts": [
+      "\"No puedo ver la lista de impresoras en Windows\": Asegúrese de haber escrito correctamente \\\\printserv01 y de estar conectado a la red corporativa, no a la red de invitados."
+    ],
+    "ground_truth": "Debe asegurarse de dos cosas: primero, que haya escrito correctamente \\\\printserv01 (con dos barras invertidas), y segundo, que esté conectado a la red corporativa (\"Innovatech_Corp\") y no a la red de invitados."
+  },
+  {
+    "question": "¿Qué significa el nombre de impresora \"NYC-FIN-BW-01\"?",
+    "contexts": [
+      "Nuestras impresoras de red siguen una convención de nomenclatura para facilitar su identificación:",
+      "Ejemplos: LON-MKT-COLOR-01 (Impresora a color de Marketing en Londres), NYC-FIN-BW-01 (Impresora blanco y negro de Finanzas en Nueva York)."
+    ],
+    "ground_truth": "Basado en la convención de nomenclatura, \"NYC-FIN-BW-01\" se refiere a la impresora número 01 de Blanco y Negro (BW) del departamento de Finanzas (FIN) en la oficina de Nueva York (NYC)."
+  },
+  {
+    "question": "¿En qué categoría del portal de soporte debo crear un ticket si no puedo instalar una impresora?",
+    "contexts": [
+      "Si después de seguir estos pasos la impresora no se instala correctamente, cree un ticket en http://support.innovatech.com (Categoría: \"Hardware e Impresoras\")..."
+    ],
+    "ground_truth": "Debe crear el ticket en el portal http://support.innovatech.com, bajo la categoría \"Hardware e Impresoras\"."
+  },
+  {
+    "question": "¿Cuál es la herramienta integrada de Windows recomendada para eliminar archivos temporales de forma segura?",
+    "contexts": [
+      "Paso 2: Utilizar la Herramienta \"Liberador de espacio en disco\" Esta es la herramienta integrada de Windows para eliminar archivos temporales de forma segura."
+    ],
+    "ground_truth": "La herramienta integrada de Windows recomendada para eliminar archivos temporales de forma segura es el \"Liberador de espacio en disco\"."
+  },
+  {
+    "question": "¿De qué carpetas del sistema NO debo eliminar archivos manualmente?",
+    "contexts": [
+      "No elimine archivos de las carpetas C:\\Windows, C:\\Program Files o C:\\Program Files (x86).",
+      "Eliminar archivos de estas ubicaciones puede dañar su sistema operativo y sus aplicaciones."
+    ],
+    "ground_truth": "No debe eliminar archivos de las carpetas C:\\Windows, C:\\Program Files o C:\\Program Files (x86), ya que hacerlo puede dañar su sistema operativo y sus aplicaciones."
+  },
+  {
+    "question": "¿Cómo puedo hacer que mis archivos de OneDrive dejen de ocupar espacio en mi disco local?",
+    "contexts": [
+      "Vaya a la pestaña \"Configuración\" y asegúrese de que la opción \"Ahorrar espacio y descargar archivos al usarlos\" esté marcada.",
+      "Busque carpetas o archivos grandes que no necesite tener disponibles sin conexión...",
+      "Haga clic derecho sobre ellos y seleccione \"Liberar espacio\".",
+      "El icono cambiará a una nube azul, indicando que el archivo está solo en la nube y no ocupa espacio en su disco."
+    ],
+    "ground_truth": "Primero, asegúrese de que la opción \"Ahorrar espacio y descargar archivos al usarlos\" esté marcada en la configuración de OneDrive. Luego, en su carpeta de OneDrive, haga clic derecho en los archivos o carpetas que ocupan espacio y seleccione \"Liberar espacio\". El icono cambiará a una nube azul, indicando que ahora solo están en la nube."
+  },
+  {
+    "question": "¿Qué debo hacer si mi disco duro sigue peligrosamente lleno después de seguir todos los pasos de la guía?",
+    "contexts": [
+      "Si después de seguir todos estos pasos su disco duro sigue peligrosamente lleno (menos del 10% de espacio libre), por favor, cree un ticket en http://support.innovatech.com (Categoría: \"Hardware y Rendimiento\") para que un técnico pueda investigar más a fondo."
+    ],
+    "ground_truth": "Si su disco duro sigue peligrosamente lleno (con menos del 10% de espacio libre) después de seguir la guía, debe crear un ticket en http://support.innovatech.com, en la categoría \"Hardware y Rendimiento\"."
+  },
+  {
+    "question": "¿Qué tipos de archivos se recomienda marcar en el Liberador de espacio en disco?",
+    "contexts": [
+      "Archivos de programa descargados",
+      "Archivos temporales de Internet",
+      "Archivos de optimización de distribución",
+      "Papelera de reciclaje (si no lo hizo en el paso 1)",
+      "Archivos temporales",
+      "Miniaturas"
+    ],
+    "ground_truth": "Se recomienda marcar las casillas de: Archivos de programa descargados, Archivos temporales de Internet, Archivos de optimización de distribución, Papelera de reciclaje, Archivos temporales y Miniaturas."
+  },
+  {
+    "question": "¿Cómo configuro mi respuesta de \"Fuera de la Oficina\" en la versión web de Outlook?",
+    "contexts": [
+      "Inicie sesión en http://outlook.office.com.",
+      "Haga clic en el icono de engranaje (Configuración) en la esquina superior derecha.",
+      "Seleccione \"Correo\" -> \"Respuestas automáticas\".",
+      "Active el interruptor \"Activar respuestas automáticas\".",
+      "Siga los pasos 5, 6 y 7 del procedimiento anterior para configurar el intervalo de tiempo y redactar sus mensajes.",
+      "Haga clic en \"Guardar\" en la parte inferior."
+    ],
+    "ground_truth": "Debe iniciar sesión en http://outlook.office.com, hacer clic en el icono de engranaje (Configuración), luego seleccionar \"Correo\" y \"Respuestas automáticas\". Allí, active el interruptor, configure sus mensajes y el intervalo de tiempo, y haga clic en \"Guardar\"."
+  },
+  {
+    "question": "¿Puedo configurar un mensaje de fuera de oficina diferente para mis colegas y para personas externas?",
+    "contexts": [
+      "Redacte sus Mensajes: Hay dos pestañas:",
+      "\"Dentro de mi organización\": Este mensaje será visto por sus colegas de Innovatech Solutions.",
+      "\"Fuera de mi organización\": Este mensaje será visto por cualquier persona externa."
+    ],
+    "ground_truth": "Sí, la herramienta de respuestas automáticas tiene dos pestañas separadas: \"Dentro de mi organización\" para los colegas de Innovatech Solutions, y \"Fuera de mi organización\" para contactos externos."
+  },
+  {
+    "question": "¿Activar las respuestas automáticas también rechaza las invitaciones a reuniones que reciba?",
+    "contexts": [
+      "Reuniones: Activar las respuestas automáticas no rechaza automáticamente las invitaciones a reuniones que reciba mientras está fuera.",
+      "Deberá gestionar su calendario por separado."
+    ],
+    "ground_truth": "No, activar las respuestas automáticas no rechaza automáticamente las invitaciones a reuniones. Debe gestionar su calendario por separado."
+  },
+  {
+    "question": "¿Cómo activo las respuestas automáticas en la aplicación de escritorio de Outlook?",
+    "contexts": [
+      "Abra la aplicación de Outlook.",
+      "Haga clic en \"Archivo\" en la esquina superior izquierda.",
+      "En la pantalla de \"Información de la cuenta\", haga clic en el botón \"Respuestas automáticas\".",
+      "En la ventana que aparece, seleccione la opción \"Enviar respuestas automáticas\"."
+    ],
+    "ground_truth": "En la aplicación de escritorio de Outlook, haga clic en \"Archivo\" en la esquina superior izquierda. En la pantalla de \"Información de la cuenta\", haga clic en el botón \"Respuestas automáticas\" y luego seleccione \"Enviar respuestas automáticas\"."
+  },
+  {
+    "question": "¿Qué pasa si olvido poner una fecha de finalización a mi respuesta automática?",
+    "contexts": [
+      "Desactivación: Si no establece un intervalo de tiempo, recuerde desactivar manualmente las respuestas automáticas a su regreso.",
+      "Outlook le mostrará un recordatorio prominente en la parte superior de la aplicación."
+    ],
+    "ground_truth": "Si no establece un intervalo de tiempo, deberá desactivar las respuestas automáticas manualmente cuando regrese. Outlook le mostrará un recordatorio prominente en la aplicación."
+  },
+  {
+    "question": "¿Cuáles son los requisitos para una contraseña segura en Innovatech?",
+    "contexts": [
+      "Las contraseñas deben tener una longitud mínima de 12 caracteres.",
+      "Deben incluir una combinación de letras mayúsculas, minúsculas, números y símbolos.",
+      "Está prohibido reutilizar contraseñas o compartirlas con otras personas."
+    ],
+    "ground_truth": "Las contraseñas deben cumplir tres requisitos: 1) tener una longitud mínima de 12 caracteres, 2) incluir una combinación de letras mayúsculas, minúsculas, números y símbolos, y 3) no deben ser reutilizadas ni compartidas."
+  },
+  {
+    "question": "¿Qué debo hacer si sospecho que he recibido un correo de phishing?",
+    "contexts": [
+      "Cualquier sospecha de incidente de seguridad (ej. correo de phishing, pérdida de dispositivo, comportamiento anómalo del sistema) debe ser reportada inmediatamente al Help Desk de TI a través del correo security@innovatech.com."
+    ],
+    "ground_truth": "Si sospecha de un correo de phishing, debe reportarlo inmediatamente al Help Desk de TI enviando un correo a security@innovatech.com."
+  },
+  {
+    "question": "Según la política de seguridad, ¿qué es la clasificación de datos \"Interno\"?",
+    "contexts": [
+      "Interno: Información para uso exclusivo de los empleados de Innovatech (ej. manuales, guías)."
+    ],
+    "ground_truth": "La clasificación \"Interno\" se refiere a información que es para uso exclusivo de los empleados de Innovatech, como por ejemplo, manuales y guías."
+  },
+  {
+    "question": "¿Está permitido instalar software no autorizado en mi laptop corporativa?",
+    "contexts": [
+      "Queda estrictamente prohibida la instalación de software no autorizado o sin licencia."
+    ],
+    "ground_truth": "No, la política de seguridad indica que queda estrictamente prohibida la instalación de software no autorizado o sin licencia."
+  },
+  {
+    "question": "Según la política de seguridad, ¿qué debo hacer siempre que me ausente de mi puesto de trabajo?",
+    "contexts": [
+      "Los dispositivos deben ser bloqueados siempre que el usuario se ausente de su puesto."
+    ],
+    "ground_truth": "Debe bloquear sus dispositivos (como su laptop) siempre que se ausente de su puesto."
+  },
+  {
+    "question": "¿Cómo solicito acceso a un nuevo software, como Salesforce?",
+    "contexts": [
+      "Acceda al Portal de Soporte de TI en: http://support.innovatech.com",
+      "Haga clic en \"Crear Nuevo Ticket\" o \"Catálogo de Servicios\".",
+      "Seleccione la categoría: \"Solicitudes de Servicio\" -> \"Cuentas y Accesos\".",
+      "Complete el formulario con la siguiente información:"
+    ],
+    "ground_truth": "Debe acceder al Portal de Soporte de TI en http://support.innovatech.com, hacer clic en \"Crear Nuevo Ticket\" o \"Catálogo de Servicios\", y seleccionar la categoría \"Solicitudes de Servicio\" -> \"Cuentas y Accesos\". Luego, debe completar el formulario."
+  },
+  {
+    "question": "¿Cuál es el campo más importante que debo llenar al solicitar un nuevo acceso a un sistema?",
+    "contexts": [
+      "Justificación del Negocio: Este es el campo más importante.",
+      "Explique por qué necesita este acceso para realizar sus funciones laborales. Describa las tareas que no puede realizar sin él."
+    ],
+    "ground_truth": "El campo más importante es la \"Justificación del Negocio\". En él, debe explicar por qué necesita este acceso para realizar sus funciones laborales y describir las tareas que no puede hacer sin él."
+  },
+  {
+    "question": "¿Quién debe aprobar mi solicitud de software antes de que TI la procese?",
+    "contexts": [
+      "Una vez enviado el ticket, el sistema enviará automáticamente una notificación por correo electrónico a su gerente directo para que apruebe la solicitud.",
+      "La solicitud no será procesada por el equipo de TI hasta que no sea aprobada por el gerente."
+    ],
+    "ground_truth": "Su gerente directo debe aprobar la solicitud. El equipo de TI no procesará la solicitud hasta que sea aprobada por el gerente."
+  },
+  {
+    "question": "La política de acceso menciona el \"Principio de Mínimo Privilegio\". ¿Qué significa eso?",
+    "contexts": [
+      "Principio de Mínimo Privilegio: Solo se otorgará el nivel de acceso estrictamente necesario para que el empleado pueda cumplir con sus responsabilidades laborales."
+    ],
+    "ground_truth": "El \"Principio de Mínimo Privilegio\" significa que solo se le otorgará el nivel de acceso estrictamente necesario para que pueda cumplir con sus responsabilidades laborales."
+  },
+  {
+    "question": "¿Cómo puedo ayudar a TI a saber qué permisos exactos necesito para un software?",
+    "contexts": [
+      "Si es posible, identifique a un colega que ya tenga el acceso deseado.",
+      "Esto ayuda a TI a replicar los permisos correctos.",
+      "Usuario de Referencia (Opcional): Ingrese el nombre de un colega con los permisos que necesita."
+    ],
+    "ground_truth": "Puede ayudar a TI identificando a un colega que ya tenga los permisos que usted necesita e ingresando su nombre en el campo \"Usuario de Referencia\" al crear el ticket. Esto ayuda a TI a replicar los permisos correctos."
+  },
+  {
+    "question": "¿Cuál es la URL para restablecer mi contraseña olvidada?",
+    "contexts": [
+      "Abra un navegador web (Chrome, Edge, Firefox) y diríjase a la siguiente URL: https://passwordreset.innovatech.com"
+    ],
+    "ground_truth": "La URL del portal de autoservicio para restablecer contraseñas es: https://passwordreset.innovatech.com"
+  },
+  {
+    "question": "¿Cuántos métodos de verificación debo completar para restablecer mi contraseña usando el autoservicio?",
+    "contexts": [
+      "El sistema le presentará las opciones de verificación que usted configuró previamente.",
+      "Deberá completar dos de las siguientes opciones:",
+      "Opción A: Código vía App de Autenticación:",
+      "Opción B: Código vía SMS:",
+      "Opción C: Preguntas de Seguridad:"
+    ],
+    "ground_truth": "Deberá completar dos métodos de verificación de entre las opciones que configuró previamente, las cuales pueden ser: un código vía App de Autenticación, un código vía SMS o responder a sus preguntas de seguridad."
+  },
+  {
+    "question": "¿Cuáles son los requisitos que debe cumplir mi nueva contraseña corporativa?",
+    "contexts": [
+      "Mínimo 12 caracteres.",
+      "Debe contener al menos una letra mayúscula (A-Z), una letra minúscula (a-z), un número (0-9) y un símbolo (!, @, #, $, etc.).",
+      "No puede ser una de sus últimas 5 contraseñas utilizadas."
+    ],
+    "ground_truth": "La nueva contraseña debe tener un mínimo de 12 caracteres, debe contener al menos una letra mayúscula, una minúscula, un número y un símbolo. Además, no puede ser una de sus últimas 5 contraseñas utilizadas."
+  },
+  {
+    "question": "¿Qué hago si no he configurado mis métodos de recuperación (MFA, preguntas) y no puedo usar el autoservicio de contraseña?",
+    "contexts": [
+      "Si no puede completar este proceso o no ha configurado sus métodos de recuperación, por favor, contacte a la Mesa de Ayuda de TI:",
+      "Teléfono: Extensión interna 5555 (Opción 1)."
+    ],
+    "ground_truth": "Si no ha configurado sus métodos de recuperación y no puede usar el autoservicio, debe contactar a la Mesa de Ayuda de TI por teléfono, marcando la extensión interna 5555, Opción 1."
+  },
+  {
+    "question": "¿El departamento de TI alguna vez me pedirá mi contraseña por correo electrónico?",
+    "contexts": [
+      "Seguridad: El departamento de TI nunca le pedirá su contraseña por correo electrónico o por teléfono.",
+      "Si recibe una solicitud de este tipo, repórtela inmediatamente a security@innovatech.com."
+    ],
+    "ground_truth": "No, el departamento de TI nunca le pedirá su contraseña por correo electrónico o por teléfono. Si recibe una solicitud de este tipo, debe reportarla inmediatamente a security@innovatech.com."
+  }
+]
